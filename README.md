@@ -1,0 +1,1 @@
+ssh-keygen -t rsa -b 4096 -C "tu_email@ejemplo.com"
